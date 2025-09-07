@@ -1,0 +1,179 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+
+:root{
+    --black-color: #000;
+    --background-color: #ceeaff;
+    --primary-color: #da7fb7;
+    --secondary-color: #b46666;
+    --card-color: #8ba6c7;
+
+    --font-size-m: medium;
+
+    --font-weight: lighter;
+
+    --border-radius: 30px;
+
+    --site-max-width: 1300px;
+
+}
+
+
+.about-section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--withe-color);
+    padding-top: 40px;
+    
+
+}
+
+.about-section .about-content{
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    justify-content: space-between;
+    
+
+& h2 {
+    flex: 1;
+    color: var(--black-color);
+    font-family: fantasy;
+    font-size: 4rem;
+}
+& p{
+    flex: 1;
+    color: var(--black-color);
+    font-family: serif;
+    font-size: large;
+    text-align: justify;
+    padding-left: 20px;
+}
+
+}
+
+.about-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-section .about-video{
+    max-width: 40rem;
+    margin-left: 30px;
+    position: relative;
+}
+.contact-section{
+    max-width: 700px;
+    margin: 4rem auto;
+    padding: 3rem 2rem;
+    background-color: var(--white-color);
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-top: 150px;
+}
+
+.contact-section{
+    justify-content: center;
+    justify-items: center;
+    display: flex;
+    padding-top: 40px;
+
+}
+
+.contact-title{
+    text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 2.5rem;
+}
+
+.contact-field{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.contact-field label{
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+    color: var(--black-color);
+
+}
+
+.contact-field input[type="text"],
+.contact-field input[type="email"],
+.contact-field input[type="tel"] {
+    padding: 0.8rem 1rem 0.8rem 40px;
+    border: 1px solid var(--background-color);
+    border-radius: 10px;
+    font-size: large;
+    transition: border-color 0.3s ease;
+}
+
+.contact-field input:focus{
+    border-color: #007bff;
+    outline: none;
+}
+
+.contact-field i{
+    position: relative;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--black-color);
+    font-size: 20px;
+    pointer-events: none;
+}
+
+.send{
+    background-color: var(#f593a0);
+    color: var(--black-color);
+    padding: 10px 25px;
+    font-size: 1.1rem;
+    display: block;
+    font-weight: 600;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: serif;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s ease;
+    box-shadow: 5px 5px 10px var(#f8cdba), -5px -5px 10px #ffffff;
+    transition: all 0.3 ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 auto; /* Centra el botón */
+    max-width: 250px;
+
+    width: 0 auto;
+    
+}
+
+.send:hover{
+     background-color: var(--secondary-color);
+}
+
+.send:active{
+    transform: scale(0.98);
+}
+/*Estilo del footer*/
+
+.footer{
+    background: linear-gradient(to bottom, #8ba6c7, #000);;
+    color: white;
+    padding: 40px 20px 20px;
+}
